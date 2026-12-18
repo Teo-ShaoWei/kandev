@@ -1,5 +1,5 @@
 ---
-created: 2026-11-08
+created: 2026-12-18
 status: completed
 requirements:
   - REQ-AGENTS-RUNTIME-UPDATES-001
@@ -20,7 +20,14 @@ one grouped review change and does not activate a runtime.
 
 | Package | Previous | Proposed |
 | --- | --- | --- |
-| `@github/copilot` | `1.0.105` | `1.0.106` |
+| `@agentclientprotocol/claude-agent-acp` | `0.100.0` | `0.118.1` |
+| `@agentclientprotocol/codex-acp` | `2.5.0` | `2.16.1` |
+| `@github/copilot` | `1.0.106` | `1.0.128` |
+| `@google/gemini-cli` | `0.67.0` | `0.74.1` |
+| `@openai/codex` | `0.166.0` | `0.179.0` |
+| `@opencode/cli` | `2.2.5` | `2.6.4` |
+| `opencode-ai` | `1.19.5` | `1.19.6` |
+| `pi-acp` | `0.0.34` | `0.0.36` |
 
 ## Validation
 
