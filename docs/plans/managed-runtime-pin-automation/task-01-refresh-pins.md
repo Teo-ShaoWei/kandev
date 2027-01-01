@@ -4,7 +4,7 @@ title: "Refresh managed runtime pins"
 status: completed
 wave: 1
 depends_on: []
-created: 2026-11-08
+created: 2027-01-01
 plan: "plan.md"
 requirements:
   - REQ-AGENTS-RUNTIME-UPDATES-001
@@ -29,7 +29,14 @@ commands before writing this completed record.
 
 | Package | Previous | Proposed |
 | --- | --- | --- |
-| `@github/copilot` | `1.0.105` | `1.0.106` |
+| `@agentclientprotocol/claude-agent-acp` | `0.100.0` | `0.120.1` |
+| `@agentclientprotocol/codex-acp` | `2.5.0` | `2.18.0` |
+| `@github/copilot` | `1.0.106` | `1.0.129` |
+| `@google/gemini-cli` | `0.67.0` | `0.74.1` |
+| `@openai/codex` | `0.166.0` | `0.180.0` |
+| `@opencode/cli` | `2.2.5` | `2.7.0` |
+| `opencode-ai` | `1.19.5` | `1.19.6` |
+| `pi-acp` | `0.0.34` | `0.0.36` |
 
 ## Validation
 
